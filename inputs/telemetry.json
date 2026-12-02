@@ -1,0 +1,179 @@
+{
+  "events": [
+    {
+      "receivedAt": 112,
+      "device": "T1",
+      "type": "forecast",
+      "payload": {
+        "kw": [
+          78,
+          93
+        ],
+        "at": 112,
+        "through": 190
+      }
+    },
+    {
+      "receivedAt": 113,
+      "device": "T2",
+      "type": "forecast",
+      "payload": {
+        "kw": [
+          63,
+          79
+        ],
+        "at": 112,
+        "through": 188
+      }
+    },
+    {
+      "receivedAt": 114,
+      "device": "T3",
+      "type": "forecast",
+      "payload": {
+        "kw": [
+          22,
+          29
+        ],
+        "at": 113,
+        "through": 196
+      }
+    },
+    {
+      "receivedAt": 122,
+      "device": "storage",
+      "type": "state",
+      "payload": {
+        "mode": "discharge",
+        "kw": [
+          14,
+          19
+        ],
+        "kWh": [
+          19.8,
+          20.1
+        ],
+        "epoch": "s3",
+        "at": 121
+      }
+    },
+    {
+      "receivedAt": 138,
+      "device": "T1",
+      "type": "applied",
+      "payload": {
+        "limit": "w7",
+        "requestedKw": 76,
+        "useKw": 76,
+        "at": 136
+      }
+    },
+    {
+      "receivedAt": 142,
+      "device": "T2",
+      "type": "received",
+      "payload": {
+        "limit": "w8",
+        "requestedKw": 58,
+        "at": 140
+      }
+    },
+    {
+      "receivedAt": 148,
+      "device": "PCC",
+      "type": "meter",
+      "payload": {
+        "from": 142,
+        "to": 147,
+        "kw": [
+          167,
+          171
+        ],
+        "scope": [
+          "F",
+          "G"
+        ]
+      }
+    },
+    {
+      "receivedAt": 153,
+      "device": "T2",
+      "type": "applied",
+      "payload": {
+        "limit": "w8",
+        "requestedKw": 58,
+        "useKw": 69,
+        "at": 151
+      }
+    },
+    {
+      "receivedAt": 156,
+      "device": "dispatch",
+      "type": "revision",
+      "payload": {
+        "curve": "X2",
+        "requestedKwAt193": 108,
+        "at": 156,
+        "oldKwAt193": 118
+      }
+    },
+    {
+      "receivedAt": 164,
+      "device": "T1",
+      "type": "forecast",
+      "payload": {
+        "kw": [
+          92,
+          106
+        ],
+        "at": 162,
+        "through": 203
+      }
+    },
+    {
+      "receivedAt": 172,
+      "device": "storage",
+      "type": "state",
+      "payload": {
+        "mode": "discharge",
+        "kw": [
+          19,
+          23
+        ],
+        "kWh": [
+          19.4,
+          20.0
+        ],
+        "epoch": "s3",
+        "at": 170
+      }
+    },
+    {
+      "receivedAt": 183,
+      "device": "PCC",
+      "type": "meter",
+      "payload": {
+        "from": 177,
+        "to": 181,
+        "kw": [
+          159,
+          170
+        ],
+        "scope": [
+          "F",
+          "G"
+        ]
+      }
+    },
+    {
+      "receivedAt": 196,
+      "device": "T2",
+      "type": "ack",
+      "payload": {
+        "limit": "w2",
+        "useKw": 82,
+        "at": 102
+      }
+    }
+  ]
+}
